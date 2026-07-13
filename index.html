@@ -1,0 +1,111 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelMate AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">🌍 TravelMate AI</div>
+
+<button onclick="toggleDarkMode()" id="darkBtn">
+    🌙 Dark Mode
+</button>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="planner.html">AI Planner</a></li>
+                <li><a href="hotels.html">Hotels</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Explore the World Smarter with AI</h1>
+
+        <p>
+            Search famous destinations, discover places to visit,
+            estimate your budget and generate a travel plan.
+        </p>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search Destination (Example: Goa)">
+            <button onclick="searchDestination()">Search</button>
+        </div>
+        <div id="result"></div>
+    </section>
+
+    <section class="categories">
+        <h2>Browse by Category</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                <h3>🏖️ Beaches</h3>
+            </div>
+
+            <div class="category-card">
+                <h3>🏔️ Hill Stations</h3>
+            </div>
+
+            <div class="category-card">
+                <h3>🏛️ Heritage</h3>
+            </div>
+
+            <div class="category-card">
+                <h3>🌿 Nature</h3>
+            </div>
+
+            <div class="category-card">
+                <h3>🎢 Adventure</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="featured">
+        <h2>Popular Destinations</h2>
+
+        <div class="destination-list">
+
+            <div class="destination-card">
+                <h3>Goa</h3>
+                <p>Beach Paradise</p>
+            </div>
+
+            <div class="destination-card">
+                <h3>Kerala</h3>
+                <p>Backwaters</p>
+            </div>
+
+            <div class="destination-card">
+                <h3>Manali</h3>
+                <p>Snow & Adventure</p>
+            </div>
+
+            <div class="destination-card">
+                <h3>Mysuru</h3>
+                <p>Heritage City</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+    <p>© TravelMate AI</p>
+</footer>
+
+    <script src="data/destinations.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
